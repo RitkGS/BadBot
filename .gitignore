@@ -1,0 +1,41 @@
+# ============================================================
+#  Unreal Engine generated folders
+#  These are rebuilt by the editor and must not be committed.
+# ============================================================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Platforms/*/Binaries/
+Platforms/*/Build/
+
+# ============================================================
+#  IDE / editor files
+# ============================================================
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.code-workspace
+
+# ============================================================
+#  OS files
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+#  Local / temporary files
+# ============================================================
+*.log
+*.tmp
+*.bak
